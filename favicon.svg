@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    rect { fill: #141413; }
+    text { fill: #fcfcfb; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #ecece9; }
+      text { fill: #111110; }
+    }
+  </style>
+  <rect width="32" height="32" rx="6"/>
+  <text x="16" y="21" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="500" letter-spacing="-0.4">LG</text>
+</svg>

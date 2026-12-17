@@ -1,126 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Lawlyn Grant - Engineering Portfolio. Strathclyde Engineering Student showcasing projects and skills.">
-    <title>Lawlyn Grant | Engineering Portfolio</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%232563eb'/%3E%3Ctext x='50' y='65' font-family='Arial, sans-serif' font-size='40' font-weight='bold' fill='white' text-anchor='middle'%3ELG%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Lawlyn Grant</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <nav>
-        <div class="nav-container">
-            <h2 class="nav-logo">LG</h2>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="https://personal.lawlyngrant.uk" target="_blank">Personal Projects</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <header class="hero">
-        <div class="hero-content">
-            <h1>Lawlyn Grant</h1>
-            <p class="hero-subtitle">Engineering Student at University of Strathclyde</p>
-            <p class="hero-description">Passionate about building innovative solutions and tackling complex engineering challenges.</p>
-            <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary">View Projects</a>
-                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
-            </div>
-        </div>
+  <main class="page">
+    <header class="header">
+      <h1 class="name">Lawlyn Grant</h1>
+      <nav class="header-links" aria-label="Links">
+        <a href="https://www.linkedin.com/in/lawlyn-grant-6b9036252" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
     </header>
 
-    <section id="about" class="section">
-        <div class="container">
-            <h2>About Me</h2>
-            <div class="about-content">
-                <p>I'm an engineering student at the University of Strathclyde with a passion for technology and problem-solving. My academic journey has equipped me with strong analytical skills and a solid foundation in engineering principles. I enjoy working on projects that combine technical knowledge with creative thinking to deliver impactful solutions.</p>
-                <p>Currently focused on expanding my skills in software development, data analysis, and engineering applications. I'm always eager to learn new technologies and take on challenging projects that push my boundaries.</p>
-            </div>
-        </div>
+    <!--
+    <section class="section" aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="section-title">Projects</h2>
+      <ul class="project-list">
+        <li>
+          <a class="project-row" href="https://pantry.lawlyngrant.uk" target="_blank" rel="noopener noreferrer">
+            <span class="project-name">Pantry Tracker</span>
+            <span class="project-url">pantry.lawlyngrant.uk<span class="arrow" aria-hidden="true"> ↗</span></span>
+          </a>
+        </li>
+      </ul>
     </section>
 
-    <section id="projects" class="section alt-bg">
-        <div class="container">
-            <h2>Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-content">
-                        <h3>Fitness Aggregator</h3>
-                        <p>A comprehensive fitness application that aggregates and analyzes workout data, helping users track their progress and achieve their fitness goals.</p>
-                        <a href="https://fitness-aggregator-8xsajbske4qqr5d92absrn.streamlit.app/" target="_blank" class="btn btn-outline">View Project</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-content">
-                        <h3>More Coming Soon</h3>
-                        <p>I'm currently working on exciting new projects. Stay tuned for updates!</p>
-                        <span class="btn btn-outline disabled">Coming Soon</span>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="section" aria-labelledby="experience-heading">
+      <h2 id="experience-heading" class="section-title">Experience</h2>
+      <ul class="resume-list">
+        <li class="resume-item">
+          <div class="resume-head">
+            <span class="resume-title">Role Title</span>
+            <span class="resume-date">2024 – Present</span>
+          </div>
+          <div class="resume-org">Company Name · Location</div>
+          <ul class="resume-bullets">
+            <li>Key responsibility or measurable outcome.</li>
+          </ul>
+        </li>
+      </ul>
     </section>
 
-    <section id="skills" class="section">
-        <div class="container">
-            <h2>Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-item">
-                    <h3>Equipment Operation</h3>
-                    <p>Safe and efficient equipment handling</p>
-                </div>
-                <div class="skill-item">
-                    <h3>Public Relations</h3>
-                    <p>Communication and stakeholder engagement</p>
-                </div>
-                <div class="skill-item">
-                    <h3>Administrative Compliance</h3>
-                    <p>Regulatory adherence and documentation</p>
-                </div>
-                <div class="skill-item">
-                    <h3>Self-Management</h3>
-                    <p>Time management and personal organization</p>
-                </div>
-                <div class="skill-item">
-                    <h3>Situational Awareness</h3>
-                    <p>Environment monitoring and risk assessment</p>
-                </div>
-            </div>
-        </div>
+    <section class="section" aria-labelledby="education-heading">
+      <h2 id="education-heading" class="section-title">Education</h2>
+      <ul class="resume-list">
+        <li class="resume-item">
+          <div class="resume-head">
+            <span class="resume-title">Degree / Programme</span>
+            <span class="resume-date">2020 – 2024</span>
+          </div>
+          <div class="resume-org">Institution Name</div>
+        </li>
+      </ul>
     </section>
 
-    <section id="contact" class="section alt-bg">
-        <div class="container">
-            <h2>Contact</h2>
-            <div class="contact-content">
-                <p>I'm always open to discussing new opportunities, collaborations, or just having a chat about technology and engineering.</p>
-                <div class="contact-links">
-                    <a href="mailto:lawlyngrant@icloud.com" class="contact-link">
-                        <span class="contact-icon">📧</span>
-                        lawlyngrant@icloud.com
-                    </a>
-                    <a href="https://github.com/lawlyn1" target="_blank" class="contact-link">
-                        <span class="contact-icon">💻</span>
-                        GitHub
-                    </a>
-                    <a href="https://www.linkedin.com/in/lawlyn-grant-6b9036252/" target="_blank" class="contact-link">
-                        <span class="contact-icon">💼</span>
-                        LinkedIn
-                    </a>
-                </div>
-            </div>
-        </div>
+    <section class="section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading" class="section-title">Skills</h2>
+      <ul class="skill-list">
+        <li>TypeScript</li>
+        <li>React</li>
+        <li>Next.js</li>
+        <li>PostgreSQL</li>
+      </ul>
     </section>
+    -->
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Lawlyn Grant. All rights reserved.</p>
-        </div>
+    <footer class="footer">
+      <span>lawlyngrant.uk</span>
     </footer>
+  </main>
 </body>
 </html>
